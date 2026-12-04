@@ -2,7 +2,7 @@
 
 A WhatsApp sales assistant for a small electronics shop, in Python. A customer writes *"I'm looking for a wireless mouse under $50 that works with a Mac"*, and the agent searches the inventory, checks stock, recommends something that exists at a real price, and takes the order once the customer confirms. Opening hours, the address and "talk to a person" are buttons that answer instantly, without calling the model.
 
-This is the code from the article *Build a WhatsApp AI agent in Python with Kapso and LangGraph*, which walks through it step by step.
+This is the code from the tutorial [Build a WhatsApp AI agent in Python with Kapso and LangGraph, step by step](https://www.neuronautasrd.com/en/blog/whatsapp-ai-agent-python-kapso-langgraph-step-by-step), which walks through it one checkpoint at a time. It's also [in Spanish](https://www.neuronautasrd.com/blog/whatsapp-ai-agent-python-kapso-langgraph-step-by-step).
 
 - [Kapso](https://kapso.ai) for the WhatsApp number and webhooks
 - [kapso-python](https://github.com/Joselier3/kapso-python) to verify webhooks, parse messages and send replies
