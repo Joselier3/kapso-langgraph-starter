@@ -1,0 +1,25 @@
+[project]
+name = "kapso-langgraph-starter"
+version = "0.1.0"
+description = "A WhatsApp sales agent in Python: Kapso + kapso-python + LangGraph + FastAPI."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi[standard]>=0.165",
+    "kapso-python>=0.1.0a4,<0.2",
+    "langchain>=1.5",
+    "langchain-openai>=1.8",
+    "langgraph>=1.2",
+    "python-dotenv>=1.2",
+]
+
+[dependency-groups]
+dev = ["pytest>=9"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
